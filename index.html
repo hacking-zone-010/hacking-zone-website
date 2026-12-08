@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -8,124 +7,35 @@
 <title>HACKING ZONE | Elite Cyber Security Academy</title>
 <style>
 :root{--bg:#071321;--panel:#0d1d31;--gold:#e7c987;--cyan:#57e5e8;--muted:#a9b8c9;--line:#20344b}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(circle at 80% 0%,#12334a 0,transparent 35%),var(--bg);color:#f4f7fb;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:#071321ed;border-bottom:1px solid var(--line)}
-.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:19px}
-.brand span{color:var(--cyan)}
-nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
-nav a:hover{color:var(--cyan)}
-.hero{padding:86px 0 72px}
-.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(38px,7vw,70px);line-height:1.05;margin:16px 0}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{max-width:680px;color:var(--muted);font-size:17px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:12px 20px;border-radius:7px;font-weight:bold;border:1px solid var(--gold);color:#101827;background:var(--gold)}
-.btn.alt{background:transparent;color:var(--cyan);border-color:#287d89}
-section{padding:58px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(27px,4vw,38px);margin:0 0 12px}
-.lead{color:var(--muted);max-width:700px;margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:linear-gradient(145deg,#10243a,#0a192a);border:1px solid var(--line);border-radius:12px;padding:22px}
-.card .num{color:var(--cyan);font-size:12px;letter-spacing:2px}
-.card h3{margin:8px 0;color:var(--gold)}
-.card p{color:var(--muted);margin:0}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.contactbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
-.contactbox p{color:var(--muted)}
-.notice{border-left:3px solid var(--cyan);padding:12px 16px;background:#0b2030;color:var(--muted);font-size:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#12334a 0,transparent 35%),var(--bg);color:#f4f7fb;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#071321ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:19px}.brand span{color:var(--cyan)}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}nav a:hover{color:var(--cyan)}
+.hero{padding:86px 0 72px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:bold}.hero h1{font-size:clamp(38px,7vw,70px);line-height:1.05;margin:16px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:680px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:7px;font-weight:bold;border:1px solid var(--gold);color:#101827;background:var(--gold)}.btn.alt{background:transparent;color:var(--cyan);border-color:#287d89}
+section{padding:58px 0;border-top:1px solid var(--line)}h2{font-size:clamp(27px,4vw,38px);margin:0 0 12px} .lead{color:var(--muted);max-width:700px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#10243a,#0a192a);border:1px solid var(--line);border-radius:12px;padding:22px}.card .num{color:var(--cyan);font-size:12px;letter-spacing:2px}.card h3{margin:8px 0;color:var(--gold)}.card p{color:var(--muted);margin:0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contactbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}.contactbox p{color:var(--muted)}.notice{border-left:3px solid var(--cyan);padding:12px 16px;background:#0b2030;color:var(--muted);font-size:14px}
 footer{padding:28px 0;color:var(--muted);border-top:1px solid var(--line);font-size:13px}
-@media(max-width:760px){
-.nav{align-items:flex-start;flex-direction:column;padding:14px 0}
-nav{gap:12px}
-.hero{padding:60px 0}
-.grid{grid-template-columns:1fr}
-.contact{grid-template-columns:1fr}
-}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:14px 0}nav{gap:12px}.hero{padding:60px 0}.grid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header>
-<div class="wrap nav">
-<a class="brand" href="#">HACKING <span>ZONE</span></a>
-<nav>
-<a href="#about">About</a>
-<a href="#programs">Programs</a>
-<a href="#values">Our Values</a>
-<a href="#contact">Contact</a>
-</nav>
-</div>
-</header>
+<header><div class="wrap nav"><a class="brand" href="#">HACKING <span>ZONE</span></a><nav><a href="#about">About</a><a href="#programs">Programs</a><a href="#values">Our Values</a><a href="#contact">Contact</a></nav></div></header>
 <main>
-<section class="hero" style="border:0">
-<div class="wrap">
-<div class="eyebrow">LEARN • PRACTICE • PROTECT</div>
-<h1>HACKING ZONE<br><em>Elite Cyber Security Academy</em></h1>
-<p>Build practical digital skills, understand cyber threats, and learn to protect people, devices, and information through responsible cybersecurity education.</p>
-<div class="actions">
-<a class="btn" href="#programs">Explore Programs</a>
-<a class="btn alt" href="#contact">Contact Academy</a>
-</div>
-</div>
-</section>
-<section id="about">
-<div class="wrap">
-<h2>About HACKING ZONE</h2>
-<p class="lead">A learning community focused on cybersecurity awareness, ethical practice, and real-world digital safety. Our goal is to help learners develop skills with discipline, curiosity, and responsibility.</p>
-<div class="notice">All learning activities are intended for authorized, legal, and ethical use only.</div>
-</div>
-</section>
-<section id="programs">
-<div class="wrap">
-<h2>Learning Areas</h2>
-<p class="lead">Explore foundational topics and build your knowledge step by step.</p>
-<div class="grid">
+<section class="hero" style="border:0"><div class="wrap"><div class="eyebrow">LEARN • PRACTICE • PROTECT</div><h1>HACKING ZONE<br><em>Elite Cyber Security Academy</em></h1><p>Build practical digital skills, understand cyber threats, and learn to protect people, devices, and information through responsible cybersecurity education.</p><div class="actions"><a class="btn" href="#programs">Explore Programs</a><a class="btn alt" href="#contact">Contact Academy</a></div></div></section>
+<section id="about"><div class="wrap"><h2>About HACKING ZONE</h2><p class="lead">A learning community focused on cybersecurity awareness, ethical practice, and real-world digital safety. Our goal is to help learners develop skills with discipline, curiosity, and responsibility.</p><div class="notice">All learning activities are intended for authorized, legal, and ethical use only.</div></div></section>
+<section id="programs"><div class="wrap"><h2>Learning Areas</h2><p class="lead">Explore foundational topics and build your knowledge step by step.</p><div class="grid">
 <article class="card"><div class="num">01 / FOUNDATION</div><h3>Cybersecurity Basics</h3><p>Understand digital safety, common threats, privacy, passwords, and secure online habits.</p></article>
 <article class="card"><div class="num">02 / PRACTICAL SKILLS</div><h3>Linux & Termux</h3><p>Learn command-line fundamentals, tools, and safe practice in controlled environments.</p></article>
 <article class="card"><div class="num">03 / DEFENCE</div><h3>Ethical Security</h3><p>Explore defensive security concepts, risk awareness, and responsible vulnerability reporting.</p></article>
-</div>
-</div>
-</section>
-<section id="values">
-<div class="wrap">
-<h2>Our Commitment</h2>
-<div class="grid">
+</div></div></section>
+<section id="values"><div class="wrap"><h2>Our Commitment</h2><div class="grid">
 <article class="card"><h3>Ethics First</h3><p>Respect privacy, consent, and the law in every activity.</p></article>
 <article class="card"><h3>Practical Learning</h3><p>Learn through structured lessons and guided practice.</p></article>
 <article class="card"><h3>Digital Safety</h3><p>Use knowledge to protect individuals and communities.</p></article>
-</div>
-</div>
-</section>
-<section id="contact">
-<div class="wrap">
-<h2>Connect With Us</h2>
-<p class="lead">For course information, enrollment details, or general inquiries, contact the academy.</p>
-<div class="contact">
-<div class="contactbox">
-<h3>Academy Support</h3>
-<p>Send us a message through the official communication channel. Contact details and enrollment links can be added here when finalized.</p>
-<a class="btn alt" href="mailto:">Email Academy</a>
-</div>
-<div class="contactbox">
-<h3>Student Notice</h3>
-<p>Official course schedules, announcements, and student support information will be published through the academy's verified channels.</p>
-<p class="notice">This website is an initial public-site version. Student login, staff dashboard, database, certificates, and support inbox require secure backend setup before they can be used.</p>
-</div>
-</div>
-</div>
-</section>
+</div></div></section>
+<section id="contact"><div class="wrap"><h2>Connect With Us</h2><p class="lead">For course information, enrollment details, or general inquiries, contact the academy.</p><div class="contact"><div class="contactbox"><h3>Academy Support</h3><p>Send us a message through the official communication channel. Contact details and enrollment links can be added here when finalized.</p><a class="btn alt" href="mailto:">Email Academy</a></div><div class="contactbox"><h3>Student Notice</h3><p>Official course schedules, announcements, and student support information will be published through the academy's verified channels.</p><p class="notice">This website is an initial public-site version. Student login, staff dashboard, database, certificates, and support inbox require secure backend setup before they can be used.</p></div></div></div></section>
 </main>
-<footer>
-<div class="wrap">© <span id="year"></span> HACKING ZONE — Elite Cyber Security Academy. Learn responsibly. Protect digitally.</div>
-</footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body>
-  </html>
-                        
+<footer><div class="wrap">© <span id="year"></span> HACKING ZONE — Elite Cyber Security Academy. Learn responsibly. Protect digitally.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
